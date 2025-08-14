@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Love Run | Conecta corriendo</title>
+  <meta name="description" content="Love Run es la app de citas para runners. Conoce gente que comparte tu pasión por correr, entrena en compañía y crea conexiones reales." />
+  <link rel="icon" href="icons/ic_launcher.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta property="og:title" content="Love Run | Conecta corriendo" />
+  <meta property="og:description" content="App de citas para runners. Descarga el APK y empieza a correr acompañado." />
+  <meta property="og:image" content="icons/ic_launcher.png" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+  <meta name="theme-color" content="#FF4D6D" />
+  <meta name="color-scheme" content="light only" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Love Run - Inicio">
+        <img src="icons/ic_launcher.png" width="40" height="40" alt="Logo Love Run" />
+        <span>Love Run</span>
+      </a>
+      <nav class="menu" aria-label="principal">
+        <a href="#caracteristicas">Características</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#descargar" class="btn btn-sm">Descargar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Conecta corriendo con Love Run</h1>
+          <p>La app de citas pensada para quienes aman correr. Encuentra partners de ruta, planea entrenamientos juntos y crea conexiones reales dentro y fuera de la pista.</p>
+          <div class="cta-row">
+            <a id="download-apk" class="btn btn-lg" href="apk/LoveRun.apk" download>Descargar APK</a>
+            <a class="link-more" href="#caracteristicas">Saber más</a>
+          </div>
+          <p class="note">Disponible para Android mediante archivo APK.</p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="app-card">
+            <img src="icons/ic_launcher.png" alt="Love Run App" class="app-logo" />
+            <div class="app-screen shimmer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="decor decor-1" aria-hidden="true"></div>
+      <div class="decor decor-2" aria-hidden="true"></div>
+    </section>
+
+    <section id="caracteristicas" class="section">
+      <div class="container">
+        <h2>¿Por qué Love Run?</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="feature-icon">🏃‍♀️</div>
+            <h3>Conexiones con propósito</h3>
+            <p>Matches basados en ritmos, distancias y preferencias de entrenamiento. Conoce gente que realmente comparte tu estilo.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">📍</div>
+            <h3>Rutas y quedadas</h3>
+            <p>Descubre rutas cercanas, organiza quedadas y súmate a grupos para correr en compañía.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🎯</div>
+            <h3>Objetivos compartidos</h3>
+            <p>Define metas, celebra logros y mantén la motivación con desafíos semanales.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🔒</div>
+            <h3>Privacidad primero</h3>
+            <p>Controles claros y perfiles verificados para sentirte seguro en cada paso.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="section alt">
+      <div class="container">
+        <h2>Cómo funciona</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <h3>Descarga e instala</h3>
+              <p>Obtén el APK, permite la instalación desde orígenes desconocidos en tu Android e instala Love Run.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <h3>Crea tu perfil runner</h3>
+              <p>Indica tu ritmo, distancia favorita y objetivos. Entre más detalles, mejores coincidencias.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <h3>Empieza a conectar</h3>
+              <p>Haz match, agenda rutas y conoce a tu próxima pareja de entrenamiento. ¡Corre y conecta!</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="descargar" class="section">
+      <div class="container download">
+        <h2>Descarga Love Run</h2>
+        <p>Instala la app en tu Android y empieza a conocer gente que corre como tú.</p>
+        <a class="btn btn-lg" href="apk/LoveRun.apk" download>Descargar APK</a>
+        <p class="tiny">Si la descarga no inicia, haz clic con el botón derecho y selecciona “Guardar enlace como…”.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="icons/ic_launcher.png" width="28" height="28" alt="Logo Love Run" />
+        <strong>Love Run</strong>
+      </div>
+      <div class="footer-copy">
+        <span>© <span id="year"></span> Love Run. Todos los derechos reservados.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#caracteristicas">Características</a>
+        <a href="#descargar">Descargar</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
+
